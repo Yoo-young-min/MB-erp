@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 07:50",
+ "updated": "2026-11-29 08:50",
  "weather": [
   [
    "서울·경기",
@@ -14,7 +14,7 @@
   [
    "강원 영서",
    "맑음",
-   -3
+   -2
   ],
   [
    "강원 영동",
@@ -24,12 +24,12 @@
   [
    "충북",
    "맑음",
-   0
+   1
   ],
   [
    "충남·대전",
    "맑음",
-   1
+   2
   ],
   [
    "전북",
@@ -38,7 +38,7 @@
   ],
   [
    "전남·광주",
-   "맑음",
+   "구름많음",
    4
   ],
   [
@@ -62,8 +62,22 @@
    9
   ]
  ],
- "wx_time": "11/29 7시 관측",
+ "wx_time": "11/29 8시 관측",
  "news": [
+  [
+   "떡·쌀",
+   "떡 매출 71% 늘어난 이마트24, 피자설기·과일모찌 출시",
+   "socialvalue.kr",
+   "2026-11-29",
+   "https://www.socialvalue.kr/news/view/1065569679942825"
+  ],
+  [
+   "떡·쌀",
+   "\"전통 간식에서 편의점 주력 디저트로\"…이마트24, '퓨전 떡' 3종 출시",
+   "popcornnews.net",
+   "2026-11-29",
+   "http://www.popcornnews.net/news/articleView.html?idxno=141933"
+  ],
   [
    "떡·쌀",
    "‘동네한바퀴’ 원기탕→백년시장 떡집 만난다",
@@ -77,20 +91,6 @@
    "agrinet.co.kr",
    "2026-11-27",
    "https://www.agrinet.co.kr/news/articleView.html?idxno=409258"
-  ],
-  [
-   "떡·쌀",
-   "[조 기자의 잇템 췍] 예능서 시작된 흑임자 디저트…찰떡아이스로 재탄...",
-   "1conomynews.co.kr",
-   "2026-11-27",
-   "https://www.1conomynews.co.kr/news/articleView.html?idxno=51680"
-  ],
-  [
-   "떡·쌀",
-   "장원영 '2억 소파'는 애교 수준?…지드래곤 가구 가격에 입이 '떡'",
-   "wowtv.co.kr",
-   "2026-11-27",
-   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611270137&t=NN"
   ],
   [
    "K-떡",
@@ -128,7 +128,7 @@
    "https://www.news1.kr/life-culture/book/6366342"
   ]
  ],
- "news_time": "11/29 07시",
+ "news_time": "11/29 08시",
  "sise": [
   [
    "쌀 (20kg)",
