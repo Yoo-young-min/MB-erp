@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-01 12:50",
+ "updated": "2026-12-01 13:50",
  "weather": [
   [
    "서울·경기",
    "맑음",
-   12
+   13
   ],
   [
    "인천",
@@ -14,17 +14,17 @@
   [
    "강원 영서",
    "맑음",
-   14
+   15
   ],
   [
    "강원 영동",
    "맑음",
-   19
+   17
   ],
   [
    "충북",
    "맑음",
-   14
+   15
   ],
   [
    "충남·대전",
@@ -39,31 +39,45 @@
   [
    "전남·광주",
    "맑음",
-   14
+   17
   ],
   [
    "경북·대구",
    "맑음",
-   18
+   19
   ],
   [
    "경남·부산",
    "맑음",
-   18
+   20
   ],
   [
    "울산",
    "맑음",
-   20
+   22
   ],
   [
    "제주",
-   "맑음",
-   19
+   "구름많음",
+   20
   ]
  ],
- "wx_time": "12/1 12시 관측",
+ "wx_time": "12/1 13시 관측",
  "news": [
+  [
+   "떡·쌀",
+   "북한, 3년 만에 쌀값 5.5배·환율 7.1배 폭등",
+   "nocutnews.co.kr",
+   "2026-12-01",
+   "https://www.nocutnews.co.kr/news/6615224?utm_source=naver&utm_medium=article&utm_campaign=20261201134426"
+  ],
+  [
+   "떡·쌀",
+   "[밥이 답이다] (117) 미국에서는 쌀을 어떻게 팔고 있을까?",
+   "sommeliertimes.com",
+   "2026-12-01",
+   "https://www.sommeliertimes.com/news/articleView.html?idxno=131950"
+  ],
   [
    "떡·쌀",
    "북한 시장 쌀값 3년 새 5.5배…달러 환율 7.1배",
@@ -77,20 +91,6 @@
    "SBS",
    "2026-12-01",
    "https://biz.sbs.co.kr/article_hub/20000350020?division=NAVER"
-  ],
-  [
-   "떡·쌀",
-   "장마당에 주도권 잃은 북한 경제⋯3년새 쌀값 5.5배·환율 7.1배 '폭등'",
-   "etoday.co.kr",
-   "2026-12-01",
-   "https://www.etoday.co.kr/news/view/2655238"
-  ],
-  [
-   "떡·쌀",
-   "\"쌀 한포대에 82만원\"…임금 20배 올리자 北에 생긴 일",
-   "이데일리",
-   "2026-12-01",
-   "https://www.edaily.co.kr/News/Read?newsId=02988086645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
   ],
   [
    "제지·포장",
@@ -128,7 +128,7 @@
    "https://www.hankyung.com/article/202611309627i"
   ]
  ],
- "news_time": "12/1 12시",
+ "news_time": "12/1 13시",
  "sise": [
   [
    "쌀 (20kg)",
