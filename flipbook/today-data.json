@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 07:50",
+ "updated": "2026-12-04 08:50",
  "weather": [
   [
    "서울·경기",
@@ -9,7 +9,7 @@
   [
    "인천",
    "맑음",
-   0
+   1
   ],
   [
    "강원 영서",
@@ -39,7 +39,7 @@
   [
    "전남·광주",
    "구름많음",
-   1
+   2
   ],
   [
    "경북·대구",
@@ -48,13 +48,13 @@
   ],
   [
    "경남·부산",
-   "구름많음",
-   8
+   "맑음",
+   9
   ],
   [
    "울산",
-   "맑음",
-   7
+   "구름많음",
+   8
   ],
   [
    "제주",
@@ -62,7 +62,7 @@
    8
   ]
  ],
- "wx_time": "12/4 7시 관측",
+ "wx_time": "12/4 8시 관측",
  "news": [
   [
    "제지·포장",
@@ -128,7 +128,7 @@
    "https://www.edaily.co.kr/News/Read?newsId=01922086645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
   ]
  ],
- "news_time": "12/4 07시",
+ "news_time": "12/4 08시",
  "sise": [
   [
    "쌀 (20kg)",
