@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04 06:50",
+ "updated": "2026-12-04 07:50",
  "weather": [
   [
    "서울·경기",
    "맑음",
-   3
+   2
   ],
   [
    "인천",
@@ -13,7 +13,7 @@
   ],
   [
    "강원 영서",
-   "흐림",
+   "구름많음",
    1
   ],
   [
@@ -38,8 +38,8 @@
   ],
   [
    "전남·광주",
-   "맑음",
-   2
+   "구름많음",
+   1
   ],
   [
    "경북·대구",
@@ -48,8 +48,8 @@
   ],
   [
    "경남·부산",
-   "맑음",
-   7
+   "구름많음",
+   8
   ],
   [
    "울산",
@@ -62,8 +62,15 @@
    8
   ]
  ],
- "wx_time": "12/4 6시 관측",
+ "wx_time": "12/4 7시 관측",
  "news": [
+  [
+   "제지·포장",
+   "[인사이드 스토리]종이 힘 뺀 사이 안방 꿰찬 테크닉스…한솔의 앞날은",
+   "비즈워치",
+   "2026-12-04",
+   "https://news.bizwatch.co.kr/article/industry/2026/12/03/0033"
+  ],
   [
    "떡·쌀",
    "에너지 가격 반영 ‘납품대금 연동제’ 2·3차 협력사엔 그림의 떡",
@@ -100,13 +107,6 @@
    "https://www.jeonmae.co.kr/news/articleView.html?idxno=1318907"
   ],
   [
-   "제지·포장",
-   "AI 피부 분석과 한복 포장 접목으로 해외 접점 확대 - 케이미솔루션 최...",
-   "handmk.com",
-   "2026-12-03",
-   "https://www.handmk.com/news/articleView.html?idxno=45745"
-  ],
-  [
    "떡·쌀",
    "충남세종농협 RPC 운영협의회 개최… 쌀 수확·판매 저조 속 쌀값은 '반...",
    "농수축산신문",
@@ -128,7 +128,7 @@
    "https://www.edaily.co.kr/News/Read?newsId=01922086645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
   ]
  ],
- "news_time": "12/4 06시",
+ "news_time": "12/4 07시",
  "sise": [
   [
    "쌀 (20kg)",
