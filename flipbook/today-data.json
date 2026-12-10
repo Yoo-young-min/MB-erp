@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 08:50",
+ "updated": "2026-12-10 09:50",
  "weather": [
   [
    "서울·경기",
@@ -19,12 +19,12 @@
   [
    "강원 영동",
    "비",
-   2
+   3
   ],
   [
    "충북",
    "비",
-   4
+   5
   ],
   [
    "충남·대전",
@@ -48,8 +48,8 @@
   ],
   [
    "경남·부산",
-   "비",
-   8
+   "흐림",
+   9
   ],
   [
    "울산",
@@ -62,8 +62,15 @@
    11
   ]
  ],
- "wx_time": "12/10 8시 관측",
+ "wx_time": "12/10 9시 관측",
  "news": [
+  [
+   "떡·쌀",
+   "동네 떡집도 ‘유기농 재료’ 표시 추진⋯재검토기한 규제 108건 정비",
+   "etoday.co.kr",
+   "2026-12-10",
+   "https://www.etoday.co.kr/news/view/2659171"
+  ],
   [
    "떡·쌀",
    "청약도 매매도 '그림의 떡'…청년 주거사다리 흔들",
@@ -114,13 +121,6 @@
    "https://biz.chosun.com/industry/business-venture/2026/12/09/JWWNW2DPIVAC3LVYSJKYSRT2N4/?utm_source=naver&utm_medium=original&utm_campaign=biz"
   ],
   [
-   "떡·쌀",
-   "거제시쌀전업농회, 지역 소외계층을 위한 사랑의 쌀 기부",
-   "newsgn.com",
-   "2026-12-09",
-   "https://www.newsgn.com/news/articleView.html?idxno=590944"
-  ],
-  [
    "제지·포장",
    "적자 못 버틴 제지업계…결국 ‘가격인상’",
    "헤럴드경제",
@@ -135,7 +135,7 @@
    "https://www.kmib.co.kr/article/20261207501601"
   ]
  ],
- "news_time": "12/10 08시",
+ "news_time": "12/10 09시",
  "sise": [
   [
    "쌀 (20kg)",
