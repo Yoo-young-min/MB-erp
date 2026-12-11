@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 07:50",
+ "updated": "2026-12-12 08:50",
  "weather": [
   [
    "서울·경기",
@@ -9,7 +9,7 @@
   [
    "인천",
    "맑음",
-   -2
+   -3
   ],
   [
    "강원 영서",
@@ -19,12 +19,12 @@
   [
    "강원 영동",
    "맑음",
-   1
+   2
   ],
   [
    "충북",
-   "흐림",
-   3
+   "구름많음",
+   2
   ],
   [
    "충남·대전",
@@ -43,7 +43,7 @@
   ],
   [
    "경북·대구",
-   "구름많음",
+   "맑음",
    4
   ],
   [
@@ -62,8 +62,15 @@
    9
   ]
  ],
- "wx_time": "12/12 7시 관측",
+ "wx_time": "12/12 8시 관측",
  "news": [
+  [
+   "떡·쌀",
+   "\"완판 방앗간·떡집이 오프라인으로\"… SSG닷컴, 유망 소상공인 '상생 팝...",
+   "economytalk.kr",
+   "2026-12-12",
+   "https://www.economytalk.kr/news/articleView.html?idxno=425828"
+  ],
   [
    "제지·포장",
    "[초점] 포장폐기물 관리, 분리배출 넘어 생산단계부터…통합관리 독립법...",
@@ -79,18 +86,25 @@
    "https://www.1conomynews.co.kr/news/articleView.html?idxno=52065"
   ],
   [
+   "떡·쌀",
+   "하늘 위에서 맛보는 쌀국수...베트남 여행객 홀린 '가성비 비즈니스'",
+   "한국경제",
+   "2026-12-11",
+   "https://www.hankyung.com/article/202611169863i"
+  ],
+  [
+   "떡·쌀",
+   "[1-LIFE] \"맞벌이해도 서울 집은 그림의 떡\"…3040 신혼부부의 내 집 마련...",
+   "sisacast.kr",
+   "2026-12-11",
+   "http://www.sisacast.kr/news/articleView.html?idxno=103076"
+  ],
+  [
    "제지·포장",
    "EU 포장재 규제 대응 진단 기업 16.7% 불과…무역협회, 시험성적서 발급...",
    "impacton.net",
    "2026-12-11",
    "https://www.impacton.net/news/articleView.html?idxno=31085"
-  ],
-  [
-   "떡·쌀",
-   "산지 쌀값 ‘반등세’..공공비축미 매입가 ‘촉각’",
-   "andongmbc.co.kr",
-   "2026-12-10",
-   "http://andongmbc.co.kr/adboard/NewsView86191"
   ],
   [
    "제지·포장",
@@ -105,23 +119,9 @@
    "newstomato.com",
    "2026-12-10",
    "http://www.newstomato.com/ReadNews.aspx?no=1323690&inflow=N"
-  ],
-  [
-   "떡·쌀",
-   "파주쌀 비대위 \"참드림 8만원·농민이사 추천\" 요구… 조공법인 \"재정난...",
-   "joongboo.com",
-   "2026-12-10",
-   "https://www.joongboo.com/news/articleView.html?idxno=363744980"
-  ],
-  [
-   "떡·쌀",
-   "산지 쌀값 80kg들이 22만9940원 ‘반등세’…공공비축미 매입가 ‘촉각...",
-   "농민신문",
-   "2026-12-10",
-   "https://www.nongmin.com/article/20261209500485"
   ]
  ],
- "news_time": "12/12 07시",
+ "news_time": "12/12 08시",
  "sise": [
   [
    "쌀 (20kg)",
