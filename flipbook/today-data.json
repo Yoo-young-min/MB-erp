@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-11 13:50",
+ "updated": "2026-12-11 14:50",
  "weather": [
   [
    "서울·경기",
    "흐림",
-   6
+   5
   ],
   [
    "인천",
@@ -24,7 +24,7 @@
   [
    "충북",
    "흐림",
-   6
+   7
   ],
   [
    "충남·대전",
@@ -34,11 +34,11 @@
   [
    "전북",
    "흐림",
-   9
+   8
   ],
   [
    "전남·광주",
-   "흐림",
+   "구름많음",
    9
   ],
   [
@@ -62,7 +62,7 @@
    10
   ]
  ],
- "wx_time": "12/11 13시 관측",
+ "wx_time": "12/11 14시 관측",
  "news": [
   [
    "떡·쌀",
@@ -121,7 +121,7 @@
    "https://biz.chosun.com/industry/business-venture/2026/12/09/JWWNW2DPIVAC3LVYSJKYSRT2N4/?utm_source=naver&utm_medium=original&utm_campaign=biz"
   ]
  ],
- "news_time": "12/11 13시",
+ "news_time": "12/11 14시",
  "sise": [
   [
    "쌀 (20kg)",
