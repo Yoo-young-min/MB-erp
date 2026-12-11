@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-11 17:50",
+ "updated": "2026-12-11 18:50",
  "weather": [
   [
    "서울·경기",
-   "흐림",
-   5
+   "구름많음",
+   4
   ],
   [
    "인천",
    "흐림",
-   5
+   4
   ],
   [
    "강원 영서",
    "흐림",
-   6
+   5
   ],
   [
    "강원 영동",
-   "구름많음",
-   7
+   "맑음",
+   6
   ],
   [
    "충북",
-   "흐림",
+   "구름많음",
    6
   ],
   [
    "충남·대전",
    "구름많음",
-   7
+   5
   ],
   [
    "전북",
    "구름많음",
-   8
+   7
   ],
   [
    "전남·광주",
@@ -44,17 +44,17 @@
   [
    "경북·대구",
    "구름많음",
-   10
+   9
   ],
   [
    "경남·부산",
    "구름많음",
-   9
+   8
   ],
   [
    "울산",
    "구름많음",
-   9
+   8
   ],
   [
    "제주",
@@ -62,8 +62,22 @@
    10
   ]
  ],
- "wx_time": "12/11 17시 관측",
+ "wx_time": "12/11 18시 관측",
  "news": [
+  [
+   "제지·포장",
+   "[초점] 포장폐기물 관리, 분리배출 넘어 생산단계부터…통합관리 독립법...",
+   "energydaily.co.kr",
+   "2026-12-11",
+   "https://www.energydaily.co.kr/news/articleView.html?idxno=206099"
+  ],
+  [
+   "떡·쌀",
+   "[조기자의 잇템 췍] 3900원으로 즐기는 한정선…GS25 요거트 찹쌀떡 맛은",
+   "1conomynews.co.kr",
+   "2026-12-11",
+   "https://www.1conomynews.co.kr/news/articleView.html?idxno=52065"
+  ],
   [
    "떡·쌀",
    "하늘 위에서 맛보는 쌀국수...베트남 여행객 홀린 '가성비 비즈니스'",
@@ -93,13 +107,6 @@
    "https://www.donga.com/news/Society/article/all/20261211/135181181/2"
   ],
   [
-   "떡·쌀",
-   "산지 쌀값 ‘반등세’..공공비축미 매입가 ‘촉각’",
-   "andongmbc.co.kr",
-   "2026-12-10",
-   "http://andongmbc.co.kr/adboard/NewsView86191"
-  ],
-  [
    "제지·포장",
    "반발에도 종잇값 올리는 제지업계…적자에 물러설 곳 없다",
    "daily.hankooki.com",
@@ -112,16 +119,9 @@
    "newstomato.com",
    "2026-12-10",
    "http://www.newstomato.com/ReadNews.aspx?no=1323690&inflow=N"
-  ],
-  [
-   "제지·포장",
-   "한솔제지·무림페이퍼 등 인쇄용지 가격 인상…펄프값 상승에 원가 부담...",
-   "조선일보",
-   "2026-12-09",
-   "https://biz.chosun.com/industry/business-venture/2026/12/09/JWWNW2DPIVAC3LVYSJKYSRT2N4/?utm_source=naver&utm_medium=original&utm_campaign=biz"
   ]
  ],
- "news_time": "12/11 17시",
+ "news_time": "12/11 18시",
  "sise": [
   [
    "쌀 (20kg)",
