@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 18:50",
+ "updated": "2026-12-13 19:50",
  "weather": [
   [
    "서울·경기",
@@ -19,7 +19,7 @@
   [
    "강원 영동",
    "흐림",
-   6
+   5
   ],
   [
    "충북",
@@ -29,32 +29,32 @@
   [
    "충남·대전",
    "흐림",
-   8
+   7
   ],
   [
    "전북",
    "비",
-   8
+   7
   ],
   [
    "전남·광주",
-   "흐림",
-   10
+   "비",
+   9
   ],
   [
    "경북·대구",
-   "비",
+   "흐림",
    7
   ],
   [
    "경남·부산",
    "흐림",
-   10
+   9
   ],
   [
    "울산",
    "흐림",
-   10
+   9
   ],
   [
    "제주",
@@ -62,7 +62,7 @@
    13
   ]
  ],
- "wx_time": "12/13 18시 관측",
+ "wx_time": "12/13 19시 관측",
  "news": [
   [
    "떡·쌀",
@@ -77,13 +77,6 @@
    "yonhapnewstv.co.kr",
    "2026-12-12",
    "http://www.yonhapnewstv.co.kr/news/MYH20261211165011vLX"
-  ],
-  [
-   "떡·쌀",
-   "\"완판 방앗간·떡집이 오프라인으로\"… SSG닷컴, 유망 소상공인 '상생 팝...",
-   "economytalk.kr",
-   "2026-12-12",
-   "https://www.economytalk.kr/news/articleView.html?idxno=425828"
   ],
   [
    "제지·포장",
@@ -107,6 +100,13 @@
    "https://www.impacton.net/news/articleView.html?idxno=31085"
   ],
   [
+   "떡·쌀",
+   "산지 쌀값 ‘반등세’..공공비축미 매입가 ‘촉각’",
+   "andongmbc.co.kr",
+   "2026-12-10",
+   "http://andongmbc.co.kr/adboard/NewsView86191"
+  ],
+  [
    "제지·포장",
    "반발에도 종잇값 올리는 제지업계…적자에 물러설 곳 없다",
    "daily.hankooki.com",
@@ -121,7 +121,7 @@
    "http://www.newstomato.com/ReadNews.aspx?no=1323690&inflow=N"
   ]
  ],
- "news_time": "12/13 18시",
+ "news_time": "12/13 19시",
  "sise": [
   [
    "쌀 (20kg)",
