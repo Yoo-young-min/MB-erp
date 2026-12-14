@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 15:50",
+ "updated": "2026-12-14 16:50",
  "weather": [
   [
    "서울·경기",
@@ -66,6 +66,13 @@
  "news": [
   [
    "떡·쌀",
+   "[여기PICK] 커피에 떡 한 조각...이디야커피 '콘치즈설기'",
+   "womentimes.co.kr",
+   "2026-12-14",
+   "https://www.womentimes.co.kr/news/articleView.html?idxno=108796"
+  ],
+  [
+   "떡·쌀",
    "쌀값 3년 새 5.5배 뛴 北…김정은 양곡가공시설 방문",
    "조선일보",
    "2026-12-14",
@@ -84,13 +91,6 @@
    "slist.kr",
    "2026-12-14",
    "https://www.slist.kr/news/articleView.html?idxno=789505"
-  ],
-  [
-   "떡·쌀",
-   "떡이야, 빵이야? 요즘 떡의 달콤한 변신",
-   "동아일보",
-   "2026-12-14",
-   "https://woman.donga.com/3/all/12/6496150/1"
   ],
   [
    "제지·포장",
@@ -121,7 +121,7 @@
    "https://biz.heraldcorp.com/article/10963813?ref=naver"
   ]
  ],
- "news_time": "12/14 15시",
+ "news_time": "12/14 16시",
  "sise": [
   [
    "쌀 (20kg)",
