@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 18:50",
+ "updated": "2026-12-17 19:50",
  "weather": [
   [
    "서울·경기",
@@ -14,16 +14,16 @@
   [
    "강원 영서",
    "흐림",
-   5
+   4
   ],
   [
    "강원 영동",
    "맑음",
-   5
+   6
   ],
   [
    "충북",
-   "흐림",
+   "맑음",
    5
   ],
   [
@@ -38,7 +38,7 @@
   ],
   [
    "전남·광주",
-   "맑음",
+   "흐림",
    6
   ],
   [
@@ -49,12 +49,12 @@
   [
    "경남·부산",
    "맑음",
-   8
+   7
   ],
   [
    "울산",
    "맑음",
-   6
+   5
   ],
   [
    "제주",
@@ -62,8 +62,15 @@
    9
   ]
  ],
- "wx_time": "12/17 18시 관측",
+ "wx_time": "12/17 19시 관측",
  "news": [
+  [
+   "떡·쌀",
+   "\"경영 투명화·이사회 참여 보장하라\" 파주 쌀값 갈등 격화",
+   "ikpnews.net",
+   "2026-12-17",
+   "http://www.ikpnews.net/news/articleView.html?idxno=72304"
+  ],
   [
    "떡·쌀",
    "임신중지약 '그림의 떡' 되나…최대 100만원에 비용 부담 우려",
@@ -84,13 +91,6 @@
    "amnews.co.kr",
    "2026-12-17",
    "http://www.amnews.co.kr/news/articleView.html?idxno=76246"
-  ],
-  [
-   "떡·쌀",
-   "STO, 제도 시행 두 달 앞…스타트업엔 여전히 ‘그림의 떡’",
-   "쿠키뉴스",
-   "2026-12-17",
-   "https://www.kukinews.com/article/view/kuk202612170104?mtm_campaign=naver"
   ],
   [
    "제지·포장",
@@ -114,13 +114,6 @@
    "https://www.topdaily.kr/articles/113503"
   ],
   [
-   "K-떡",
-   "美 상호관세 환급 길 열렸지만 수출 中企에겐 '그림의 떡'",
-   "이데일리",
-   "2026-12-16",
-   "https://www.edaily.co.kr/News/Read?newsId=04257446645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
-  ],
-  [
    "제지·포장",
    "[담합, 그 이후] 한솔제지, 실적 반등·리니언시 효과에도 재무 부담 여...",
    "topdaily.kr",
@@ -128,8 +121,13 @@
    "https://www.topdaily.kr/articles/113489"
   ]
  ],
- "news_time": "12/17 18시",
+ "news_time": "12/17 19시",
  "sise": [
+  [
+   "쌀 (20kg)",
+   "63,406원",
+   "-"
+  ],
   [
    "찹쌀 (1kg)",
    "4,948원",
