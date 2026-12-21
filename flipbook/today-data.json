@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 15:50",
+ "updated": "2026-12-21 16:50",
  "weather": [
   [
    "서울·경기",
@@ -9,12 +9,12 @@
   [
    "인천",
    "흐림",
-   3
+   2
   ],
   [
    "강원 영서",
    "흐림",
-   2
+   1
   ],
   [
    "강원 영동",
@@ -34,7 +34,7 @@
   [
    "전북",
    "맑음",
-   6
+   5
   ],
   [
    "전남·광주",
@@ -62,8 +62,15 @@
    8
   ]
  ],
- "wx_time": "12/21 15시 관측",
+ "wx_time": "12/21 16시 관측",
  "news": [
+  [
+   "제지·포장",
+   "포장상자 '중간 마진'에 발목…홍원식 전 남양유업 회장 항소심 징역 5년",
+   "greenpostkorea.co.kr",
+   "2026-12-21",
+   "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308423"
+  ],
   [
    "떡·쌀",
    "농가 뭉쳐 수익 높이고, K푸드 판로 넓히고… 밥상 넘어선 ‘쌀의 진화...",
@@ -93,25 +100,11 @@
    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097180"
   ],
   [
-   "K-떡",
-   "[공주다문화] 한국의 대표 겨울 간식, ‘호(胡)떡’의 여정",
-   "joongdo.co.kr",
-   "2026-12-20",
-   "https://www.joongdo.co.kr/web/view.php?key=20261115010005606"
-  ],
-  [
    "떡·쌀",
    "두쫀쿠·버터떡 다음은?…편의점에 등장한 4900원 ‘머랭롤’",
    "segye.com",
    "2026-12-20",
    "https://www.segye.com/newsView/20261220501730?OutUrl=naver"
-  ],
-  [
-   "K-떡",
-   "농업회사법인㈜백제, 면·떡 세계화와 제4공장 신설로 도약 채비",
-   "농수축산신문",
-   "2026-12-18",
-   "https://www.aflnews.co.kr/news/articleView.html?idxno=334028"
   ],
   [
    "제지·포장",
@@ -126,21 +119,19 @@
    "newsfreezone.co.kr",
    "2026-12-17",
    "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724874"
-  ],
-  [
-   "제지·포장",
-   "[담합, 그 이후] 무림 제지 3사, 재무 압박 큰데 과징금까지…P&P 부담율...",
-   "topdaily.kr",
-   "2026-12-17",
-   "https://www.topdaily.kr/articles/113503"
   ]
  ],
- "news_time": "12/21 15시",
+ "news_time": "12/21 16시",
  "sise": [
   [
    "찹쌀 (1kg)",
    "4,565원",
    "▼11.7%"
+  ],
+  [
+   "붉은팥(국산) (500g)",
+   "9,548원",
+   "▼28.4%"
   ]
  ],
  "sise_time": "12.17"
