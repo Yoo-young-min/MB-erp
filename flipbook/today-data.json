@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 08:50",
+ "updated": "2026-12-21 09:31",
  "weather": [
   [
    "서울·경기",
@@ -65,6 +65,13 @@
  "wx_time": "12/21 8시 관측",
  "news": [
   [
+   "떡·쌀",
+   "농가 뭉쳐 수익 높이고, K푸드 판로 넓히고… 밥상 넘어선 ‘쌀의 진화...",
+   "munhwa.com",
+   "2026-12-21",
+   "https://www.munhwa.com/article/11640080?ref=naver"
+  ],
+  [
    "제지·포장",
    "건설 경기와 포장 수요에 실적 달렸다…아세아의 사업 구조 주목",
    "pinpointnews.co.kr",
@@ -100,13 +107,6 @@
    "https://www.segye.com/newsView/20261220501730?OutUrl=naver"
   ],
   [
-   "떡·쌀",
-   "[연중기획 하모니] 떡 빚는 몽골 부부의 달콤쫀득 한국살이 3부",
-   "yonhapnewstv.co.kr",
-   "2026-12-19",
-   "http://www.yonhapnewstv.co.kr/news/MYH202612181751366b9"
-  ],
-  [
    "K-떡",
    "농업회사법인㈜백제, 면·떡 세계화와 제4공장 신설로 도약 채비",
    "농수축산신문",
@@ -135,7 +135,7 @@
    "https://www.topdaily.kr/articles/113503"
   ]
  ],
- "news_time": "12/21 08시",
+ "news_time": "12/21 09시",
  "sise": [
   [
    "쌀 (20kg)",
