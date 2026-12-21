@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 16:50",
+ "updated": "2026-12-21 17:50",
  "weather": [
   [
    "서울·경기",
@@ -65,6 +65,13 @@
  "wx_time": "12/21 16시 관측",
  "news": [
   [
+   "떡·쌀",
+   "국제 쌀값 2008년 이후 최고…엘니뇨에 인도 '수출 빗장' 우려까지",
+   "이데일리",
+   "2026-12-21",
+   "https://www.edaily.co.kr/News/Read?newsId=03614566645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+  ],
+  [
    "제지·포장",
    "포장상자 '중간 마진'에 발목…홍원식 전 남양유업 회장 항소심 징역 5년",
    "greenpostkorea.co.kr",
@@ -100,13 +107,6 @@
    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097180"
   ],
   [
-   "떡·쌀",
-   "두쫀쿠·버터떡 다음은?…편의점에 등장한 4900원 ‘머랭롤’",
-   "segye.com",
-   "2026-12-20",
-   "https://www.segye.com/newsView/20261220501730?OutUrl=naver"
-  ],
-  [
    "제지·포장",
    "아산 에이치비페이퍼, 불소 없는 코팅으로 美 포장재 시장 뚫었다",
    "cctoday.co.kr",
@@ -121,7 +121,7 @@
    "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724874"
   ]
  ],
- "news_time": "12/21 16시",
+ "news_time": "12/21 17시",
  "sise": [
   [
    "찹쌀 (1kg)",
