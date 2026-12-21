@@ -33,6 +33,7 @@ html,body{height:100%;overflow:hidden;background:#fff;font-family:"Malgun Gothic
 #zbtn{display:none;position:absolute;left:50%;bottom:12px;transform:translateX(-50%);z-index:50;background:#fff;border:2px solid #c9a15a;color:#8a5a14;border-radius:32px;padding:11px 26px;font-size:1.2rem;font-weight:800;cursor:pointer;box-shadow:0 3px 12px rgba(0,0,0,.18);white-space:nowrap;font-family:inherit;-webkit-tap-highlight-color:transparent}
 #zbtn.on{display:block}
 #zbtn.zoomed{background:#c9a15a;color:#fff}
+body.mob #zbtn.below{position:static;transform:none;flex-shrink:0;padding:7px 24px;font-size:1.1rem;box-shadow:none;margin:2px 0 0}
 body.mob #zreset{display:none!important}
 /* 휴대폰 처음 열 때 한 번: 확대 방법 안내 */
 #zhint{position:fixed;inset:0;z-index:200;background:rgba(20,16,10,.62);display:flex;align-items:center;justify-content:center;padding:24px;animation:zhIn .35s ease}
@@ -239,7 +240,10 @@ window.addEventListener("load",function(){
     if(e.key==="ArrowLeft")pp();else if(e.key==="ArrowRight")np();
   });
   document.getElementById("loading").classList.remove("on");
-  if(isMobile){document.body.classList.add("mob");document.getElementById("zbtn").classList.add("on");setTimeout(zoomHint,600);}
+  if(isMobile){document.body.classList.add("mob");var zb0=document.getElementById("zbtn"),br0=document.getElementById("bar");
+    /* 휴대폰: 크게 보기 버튼을 페이지 위가 아니라 페이지 바로 아래에 두어 내용을 가리지 않게 */
+    if(zb0&&br0){br0.parentNode.insertBefore(zb0,br0);zb0.classList.add("below");}
+    zb0.classList.add("on");try{calc();show();}catch(e){}setTimeout(zoomHint,600);}
 });
 window.addEventListener("resize",function(){calc();show();});
 function calc(){
