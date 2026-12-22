@@ -76,6 +76,12 @@ header{text-align:center;padding-bottom:2vmin;border-bottom:2px solid var(--gold
 h1{font-size:2.3em;font-weight:800;letter-spacing:-.02em;margin:.2em 0 .1em}
 h1 b{color:var(--gold)}
 .today{font-size:1em;color:var(--muted)}
+.today b{font-weight:800;color:#5a3a1a}
+/* 날짜: 제목 오른쪽 빈 곳에 크게 (전체 높이는 그대로) */
+header{position:relative}
+html.emb .today,.today.side{position:absolute;right:0;top:50%;transform:translateY(-58%);text-align:right;line-height:1.15;display:block}
+html.emb .today b,.today.side b{display:block;font-size:2em;letter-spacing:-.02em}
+html.emb .today span,.today.side span{display:block;font-size:.95em;margin-top:.15em}
 .hello{font-size:.92em;margin-top:.3em}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4vmin}
 .card{background:var(--card);border:1px solid var(--line);border-radius:2.2vmin;padding:2.6vmin 2.8vmin;position:relative}
@@ -134,8 +140,8 @@ html.emb body{font-size:1.95vmin}
 html.emb .wrap{height:100%;min-height:0;padding:3.2vmin 4vmin 2vmin;gap:1.9vmin}
 html.emb header{padding-bottom:1.2vmin}
 html.emb h1{font-size:1.9em;margin:.05em 0 0}
-html.emb .today,html.emb .hello{display:inline;font-size:.88em}
-html.emb .today::after{content:" · "}
+html.emb .hello{display:inline;font-size:.88em}
+html.emb .today{font-size:1em}
 html.emb .grid{gap:1.9vmin}
 html.emb .card{padding:1.9vmin 2.4vmin}
 html.emb .card h2{margin-bottom:.8vmin}
@@ -224,7 +230,10 @@ footer{text-align:center;font-size:.95em;font-weight:700;color:#8a5a14;margin-to
 <script>
 var WD=["일","월","화","수","목","금","토"];
 var now=new Date(),t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-document.getElementById("today").textContent=now.getFullYear()+"년 "+(now.getMonth()+1)+"월 "+now.getDate()+"일 "+WD[now.getDay()]+"요일";
+(function(){var td=document.getElementById("today");
+  td.innerHTML="<b>"+(now.getMonth()+1)+"월 "+now.getDate()+"일</b> <span>"+now.getFullYear()+" · "+WD[now.getDay()]+"요일</span>";
+  /* 화면이 넓으면 제목 오른쪽에, 좁은 휴대폰(단독으로 열 때)은 제목 아래에 */
+  function side(){td.classList.toggle("side",window.innerWidth>=560);}side();window.addEventListener("resize",side);})();
 var h=now.getHours();
 document.getElementById("hello").textContent=h<11?"좋은 아침이에요. 오늘도 맛있는 떡 많이 파세요 ☀️":h<17?"바쁜 오후, 잠깐 쉬어가세요 🍵":"오늘도 수고 많으셨어요 🌙";
 
