@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22 14:50",
+ "updated": "2026-12-22 15:50",
  "weather": [
   [
    "서울·경기",
    "구름많음",
-   6
+   7
   ],
   [
    "인천",
    "맑음",
-   6
+   8
   ],
   [
    "강원 영서",
    "구름많음",
-   4
+   6
   ],
   [
    "강원 영동",
@@ -24,46 +24,60 @@
   [
    "충북",
    "구름많음",
-   6
+   8
   ],
   [
    "충남·대전",
    "구름많음",
-   6
+   7
   ],
   [
    "전북",
    "흐림",
-   6
+   7
   ],
   [
    "전남·광주",
-   "구름많음",
-   6
+   "맑음",
+   9
   ],
   [
    "경북·대구",
    "구름많음",
-   5
+   7
   ],
   [
    "경남·부산",
    "구름많음",
-   6
+   7
   ],
   [
    "울산",
-   "맑음",
+   "구름많음",
    7
   ],
   [
    "제주",
    "맑음",
-   11
+   10
   ]
  ],
- "wx_time": "12/22 12시 관측",
+ "wx_time": "12/22 15시 관측",
  "news": [
+  [
+   "떡·쌀",
+   "샘표, 동지 맞아 '동지찹쌀통팥죽' 등 전통죽 특가 판매 기획전 전개",
+   "thedailypost.kr",
+   "2026-12-22",
+   "https://www.thedailypost.kr/news/articleView.html?idxno=118201"
+  ],
+  [
+   "제지·포장",
+   "\"펄프값 연중 최고\" 제지업계, 가격 인상 불가피…담합 전력은 부담",
+   "newspicom",
+   "2026-12-22",
+   "https://www.newspim.com/news/view/20261222000881"
+  ],
   [
    "떡·쌀",
    "공급 충격에 쌀·구리 오르고, 인플레발 고금리에 금 하락",
@@ -126,23 +140,9 @@
    "pinpointnews.co.kr",
    "2026-12-22",
    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516515"
-  ],
-  [
-   "떡·쌀",
-   "국제 쌀값 2008년 이후 최고…엘니뇨에 인도 '수출 빗장' 우려까지",
-   "이데일리",
-   "2026-12-21",
-   "https://www.edaily.co.kr/News/Read?newsId=03614566645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
-  ],
-  [
-   "제지·포장",
-   "건설 경기와 포장 수요에 실적 달렸다…아세아의 사업 구조 주목",
-   "pinpointnews.co.kr",
-   "2026-12-21",
-   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515964"
   ]
  ],
- "news_time": "12/22 14시",
+ "news_time": "12/22 15시",
  "sise": [
   [
    "찹쌀 (1kg)",
