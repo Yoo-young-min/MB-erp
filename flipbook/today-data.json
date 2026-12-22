@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 20:50",
+ "updated": "2026-12-22 21:50",
  "weather": [
   [
    "서울·경기",
@@ -65,6 +65,13 @@
  "wx_time": "12/22 20시 관측",
  "news": [
   [
+   "떡·쌀",
+   "24년째 이어진 '쌀 나눔'…서산 농가와 이웃이 함께 웃다",
+   "ngonews.kr",
+   "2026-12-22",
+   "https://www.ngonews.kr/news/articleView.html?idxno=246827"
+  ],
+  [
    "K-떡",
    "성과급 잔치는 그림의 떡…\"알바만 할 순 없잖아요\" 청년 한숨",
    "news.jtbc.co.kr",
@@ -107,13 +114,6 @@
    "https://www.newspim.com/news/view/20261222000881"
   ],
   [
-   "떡·쌀",
-   "공급 충격에 쌀·구리 오르고, 인플레발 고금리에 금 하락",
-   "asiatoday.co.kr",
-   "2026-12-22",
-   "https://www.asiatoday.co.kr/kn/view.php?key=20261222010009145"
-  ],
-  [
    "K-떡",
    "적자 혁신기업엔 ‘그림의 떡’…中企 R&D 세제 문턱 낮춰야",
    "sentv.co.kr",
@@ -135,7 +135,7 @@
    "https://www.mdtoday.co.kr/news/articleView.html?idxno=632992"
   ]
  ],
- "news_time": "12/22 20시",
+ "news_time": "12/22 21시",
  "sise": [
   [
    "쌀 (20kg)",
