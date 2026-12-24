@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 09:50",
+ "updated": "2026-12-24 10:36",
  "weather": [
   [
    "서울·경기",
@@ -66,24 +66,31 @@
  "news": [
   [
    "떡·쌀",
+   "명가삼대떡집, 광주세광학교 축제에 떡 260㎏ 기부",
+   "sentv.co.kr",
+   "2026-12-24",
+   "https://www.sentv.co.kr/article/view/sentv202612240043"
+  ],
+  [
+   "떡·쌀",
+   "명가삼대떡집, 수익금 200만원 사랑의열매에 기탁",
+   "businessplus.kr",
+   "2026-12-24",
+   "https://www.businessplus.kr/news/articleView.html?idxno=122021"
+  ],
+  [
+   "떡·쌀",
+   "[포토뉴스]강원문화발전소(협)·유성떡집·약선차교육원·주부기름집 물...",
+   "kwnews.co.kr",
+   "2026-12-24",
+   "https://www.kwnews.co.kr/article/20261224500061"
+  ],
+  [
+   "떡·쌀",
    "추수 직후 하락하던 北 시장 쌀값 다시 올라…수확량 감소 영향인 듯",
    "dailynk.com",
    "2026-12-24",
    "https://www.dailynk.com/20261224-1"
-  ],
-  [
-   "떡·쌀",
-   "요아정, '겹겹이 초코쉘 찹쌀떡' 전국 매장 판매 시작... 가격은?",
-   "ggilbo.com",
-   "2026-12-23",
-   "https://www.ggilbo.com/news/articleView.html?idxno=1201421"
-  ],
-  [
-   "떡·쌀",
-   "[충청 사투리 뉴스] \"현대오일뱅크가 서산쌀 몽땅 샀대유\"",
-   "cctimes.kr",
-   "2026-12-23",
-   "http://www.cctimes.kr/news/articleView.html?idxno=943906"
   ],
   [
    "제지·포장",
@@ -91,13 +98,6 @@
    "vegannews.co.kr",
    "2026-12-23",
    "https://www.vegannews.co.kr/news/article.html?no=428360"
-  ],
-  [
-   "떡·쌀",
-   "24년째 이어진 '쌀 나눔'…서산 농가와 이웃이 함께 웃다",
-   "ngonews.kr",
-   "2026-12-22",
-   "https://www.ngonews.kr/news/articleView.html?idxno=246827"
   ],
   [
    "K-떡",
@@ -128,7 +128,7 @@
    "https://www.thebigdata.co.kr/view.php?ud=202612220813472157d0a8833aad_23"
   ]
  ],
- "news_time": "12/24 09시",
+ "news_time": "12/24 10시",
  "sise": [
   [
    "쌀 (20kg)",
@@ -139,6 +139,11 @@
    "찹쌀 (1kg)",
    "4,658원",
    "▼10.1%"
+  ],
+  [
+   "붉은팥(국산) (500g)",
+   "9,711원",
+   "▼27.0%"
   ]
  ],
  "sise_time": "12.23"
