@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 12:50",
+ "updated": "2026-12-28 13:50",
  "weather": [
   [
    "서울·경기",
@@ -9,12 +9,12 @@
   [
    "인천",
    "맑음",
-   2
+   3
   ],
   [
    "강원 영서",
    "맑음",
-   4
+   3
   ],
   [
    "강원 영동",
@@ -28,62 +28,76 @@
   ],
   [
    "충남·대전",
-   "구름많음",
+   "흐림",
    3
   ],
   [
    "전북",
-   "맑음",
-   6
+   "흐림",
+   7
   ],
   [
    "전남·광주",
-   "구름많음",
-   6
+   "흐림",
+   5
   ],
   [
    "경북·대구",
    "구름많음",
-   2
+   5
   ],
   [
    "경남·부산",
    "맑음",
-   7
+   8
   ],
   [
    "울산",
-   "맑음",
+   "흐림",
    6
   ],
   [
    "제주",
-   "구름많음",
-   9
+   "흐림",
+   10
   ]
  ],
- "wx_time": "12/28 12시 관측",
+ "wx_time": "12/28 13시 관측",
  "news": [
   [
    "제지·포장",
-   "금융투자협회, 넷마블에프앤씨·대양제지공업 K-OTC 신규 지정…30일 거...",
-   "popcornnews.net",
+   "넷마블에프앤씨·대양제지공업, K-OTC 신규 지정…30일부터 거래 시작",
+   "뉴시스",
    "2026-12-28",
-   "http://www.popcornnews.net/news/articleView.html?idxno=145636"
+   "https://www.newsis.com/view/NISX20261228_0003925859"
+  ],
+  [
+   "떡·쌀",
+   "가구당 월평균 식품비 95만 원… 떡·케이크 지출 증가 두드러져",
+   "farmnmarket.com",
+   "2026-12-28",
+   "https://www.farmnmarket.com/news/article.html?no=29226"
   ],
   [
    "제지·포장",
-   "[초점] 내년부터 아파트 종이팩 별도 배출…회수·재활용 연결이 성패 ...",
-   "energydaily.co.kr",
+   "넷마블에프앤씨·대양제지, 30일부터 K-OTC 거래",
+   "wowtv.co.kr",
    "2026-12-28",
-   "https://www.energydaily.co.kr/news/articleView.html?idxno=206547"
+   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612280070&t=NN"
   ],
   [
    "제지·포장",
-   "금투협, '넷마블에프앤씨·대양제지공업' K-OTC 신규지정",
-   "news.einfomax.co.kr",
+   "금투협, 넷마블에프앤씨·대양제지공업 K-OTC 신규 지정",
+   "lawissue.co.kr",
    "2026-12-28",
-   "https://news.einfomax.co.kr/news/articleView.html?idxno=4451466"
+   "https://www.lawissue.co.kr/view.php?ud=2026122811092692999817d053b9_12"
+  ],
+  [
+   "제지·포장",
+   "고품질 재활용 자원 ‘종이팩’ 분리배출로 살린다",
+   "naeil.com",
+   "2026-12-28",
+   "https://www.naeil.com/news/read/613774?ref=naver"
   ],
   [
    "떡·쌀",
@@ -91,13 +105,6 @@
    "etoday.co.kr",
    "2026-12-28",
    "https://www.etoday.co.kr/news/view/2665742"
-  ],
-  [
-   "제지·포장",
-   "넷마블에프앤씨·골판지업체 대양제지, K-OTC 입성…30일부터 매매",
-   "weekly.hankooki.com",
-   "2026-12-28",
-   "https://weekly.hankooki.com/news/articleView.html?idxno=7200797"
   ],
   [
    "떡·쌀",
@@ -121,13 +128,6 @@
    "https://www.domin.co.kr/news/articleView.html?idxno=1579962"
   ],
   [
-   "떡·쌀",
-   "北 쌀값 5.5배 폭등했는데 … 김주애, 또 스위스 명품 스키 논란",
-   "newdaily.co.kr",
-   "2026-12-27",
-   "https://www.newdaily.co.kr/site/data/html/2026/12/27/2026122750038.html"
-  ],
-  [
    "K-떡",
    "주연급 20명 줄줄이 출연… 초대형 캐스팅에 입이 떡 벌어지는 한국 드...",
    "wikitree.co.kr",
@@ -135,7 +135,7 @@
    "https://www.wikitree.co.kr/articles/1185391"
   ]
  ],
- "news_time": "12/28 12시",
+ "news_time": "12/28 13시",
  "sise": [
   [
    "쌀 (20kg)",
