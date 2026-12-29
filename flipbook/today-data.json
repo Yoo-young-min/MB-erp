@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 18:50",
+ "updated": "2026-12-29 19:50",
  "weather": [
   [
    "서울·경기",
@@ -66,6 +66,27 @@
  "news": [
   [
    "떡·쌀",
+   "파주쌀비대위, 한 달여 만에 수매가 투쟁 마무리",
+   "ikpnews.net",
+   "2026-12-29",
+   "http://www.ikpnews.net/news/articleView.html?idxno=72414"
+  ],
+  [
+   "떡·쌀",
+   "올해 수확기 쌀값 20kg당 5만7614원…전년 수준 안정세 유지",
+   "nocutnews.co.kr",
+   "2026-12-29",
+   "https://www.nocutnews.co.kr/news/6628715?utm_source=naver&utm_medium=article&utm_campaign=20261229190618"
+  ],
+  [
+   "떡·쌀",
+   "정부양곡 10만t 대여하고 벼 재배 조절…수확기 쌀값 23만원대 유지",
+   "헤럴드경제",
+   "2026-12-29",
+   "https://biz.heraldcorp.com/article/10983397?ref=naver"
+  ],
+  [
+   "떡·쌀",
    "농식품부, 수확기 쌀값 20㎏당 5만 7천614원…지난해와 비슷",
    "news.bbsi.co.kr",
    "2026-12-29",
@@ -77,27 +98,6 @@
    "todaykorea.co.kr",
    "2026-12-29",
    "https://www.todaykorea.co.kr/news/articleView.html?idxno=411176"
-  ],
-  [
-   "떡·쌀",
-   "새해 선물 '실속·간편'…칠갑농산, 떡국 선물 세트로 신년 공략",
-   "머니투데이",
-   "2026-12-29",
-   "https://www.mt.co.kr/industry/2026/12/29/2026122910552774838"
-  ],
-  [
-   "떡·쌀",
-   "내년부터 복지용 쌀 현미도 선택…생계급여 수급자 10㎏에 3000원",
-   "dailyt.co.kr",
-   "2026-12-29",
-   "https://www.dailyt.co.kr/article/view/dlt202612290010"
-  ],
-  [
-   "떡·쌀",
-   "10~12월 수확기 쌀값 20kg당 평균 5만7614원…지난해 수준 유지",
-   "농수축산신문",
-   "2026-12-29",
-   "https://www.aflnews.co.kr/news/articleView.html?idxno=334553"
   ],
   [
    "제지·포장",
@@ -121,7 +121,7 @@
    "http://www.hansbiz.co.kr/news/articleView.html?idxno=898993"
   ]
  ],
- "news_time": "12/29 18시",
+ "news_time": "12/29 19시",
  "sise": [
   [
    "찹쌀 (1kg)",
