@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 03:16",
+ "updated": "2026-12-30 06:50",
  "weather": [
   [
    "서울·경기",
@@ -66,6 +66,20 @@
  "news": [
   [
    "떡·쌀",
+   "[식량과 식탁사이] 국산 쌀 소비 촉진을 위한 근본 대책은 무엇인가?",
+   "farminsight.net",
+   "2026-12-30",
+   "https://www.farminsight.net/news/articleView.html?idxno=16974"
+  ],
+  [
+   "제지·포장",
+   "금융투자협회, 넷마블에프앤씨·대양제지공업 K-OTC 지정...30일부터 거래",
+   "bizwnews.com",
+   "2026-12-30",
+   "http://www.bizwnews.com/news/articleView.html?idxno=156773"
+  ],
+  [
+   "떡·쌀",
    "2026년 수확기 쌀값 20kg 5만7614원…전년 수준 유지",
    "segye.com",
    "2026-12-29",
@@ -84,13 +98,6 @@
    "ikpnews.net",
    "2026-12-29",
    "http://www.ikpnews.net/news/articleView.html?idxno=72414"
-  ],
-  [
-   "떡·쌀",
-   "올해 수확기 쌀값 20kg당 5만7614원…전년 수준 안정세 유지",
-   "nocutnews.co.kr",
-   "2026-12-29",
-   "https://www.nocutnews.co.kr/news/6628715?utm_source=naver&utm_medium=article&utm_campaign=20261229190618"
   ],
   [
    "제지·포장",
@@ -114,13 +121,6 @@
    "https://www.newsworker.co.kr/news/articleView.html?idxno=522266"
   ],
   [
-   "제지·포장",
-   "넷마블에프앤씨·대양제지, 비상장 꼬리표 떼고 'K-OTC' 무대로",
-   "hansbiz.co.kr",
-   "2026-12-28",
-   "http://www.hansbiz.co.kr/news/articleView.html?idxno=898993"
-  ],
-  [
    "K-떡",
    "한국의 맛에 반한 베트남 유학생, 떡제조전문가 되다",
    "domin.co.kr",
@@ -128,7 +128,7 @@
    "https://www.domin.co.kr/news/articleView.html?idxno=1579962"
   ]
  ],
- "news_time": "12/30 03시",
+ "news_time": "12/30 06시",
  "sise": [
   [
    "찹쌀 (1kg)",
