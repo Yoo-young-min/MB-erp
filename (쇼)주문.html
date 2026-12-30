@@ -319,19 +319,8 @@ if(_shopRaw){
   saveOrderData(); calculateRealQty(); calculateGrandTotal(); saveOrderPageData("(쇼)주문");
 });
 
-      // paste
-      tbody.addEventListener("paste",function(e){
-        e.preventDefault();
-        const text=(e.clipboardData||window.clipboardData).getData("text");
-        const rows=text.trim().split("\n");
-        const startCell=document.activeElement;
-        if(!startCell||startCell.tagName!=="TD") return;
-        const startRow=startCell.parentElement.rowIndex-1, startCol=startCell.cellIndex;
-        rows.forEach((rowText,i)=>{
-          const cols=rowText.split("\t");
-          const row=tbody.rows[startRow+i]; if(!row) return;
-          cols.forEach((colText,j)=>{ const cell=row.cells[startCol+j]; if(cell) cell.innerText=colText.trim(); });
-        });
+      // paste → 셀 입력은 주문페이지공통적용.js가 처리, 여기서는 저장만 (이중 처리 시 행 중복)
+      tbody.addEventListener("paste",function(){
         setTimeout(()=>{ saveOrderData(); calculateRealQty(); calculateGrandTotal(); highlightDuplicateNames(); saveOrderPageData("(쇼)주문"); },100);
       });
 
