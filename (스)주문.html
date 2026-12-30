@@ -226,6 +226,7 @@
 document.getElementById("orderTable").addEventListener("paste", function() {
   setTimeout(function(){
     if (typeof updateSummary === "function") updateSummary();
+    saveOrderData(); // 붙여넣은 내용 저장 (페이지 이동 후에도 유지)
   }, 100);
 });
 
