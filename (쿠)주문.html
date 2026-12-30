@@ -222,60 +222,13 @@
 
 <!-- 엑셀 복붙 기능 -->
   <script>
-document.getElementById("orderTable").addEventListener("paste", function(e) {
-
-  e.preventDefault();
-
-  const text = (e.clipboardData || window.clipboardData).getData("text");
-  const rows = text.trim().split("\n");
-
-  const tbody = document.getElementById("orderTable");
-
-  const startCell = document.activeElement;
-  if (!startCell || startCell.tagName !== "TD") return;
-
-  const startRow = startCell.parentElement.rowIndex - 1;
-  const startCol = startCell.cellIndex;
-
-  // 🔥 필요한 행 수 계산
-  const requiredRows = startRow + rows.length;
-
-  // 🔥 부족한 행 자동 추가
-  while (tbody.rows.length < requiredRows) {
-
-    const newRow = tbody.insertRow();
-
-    for (let j = 0; j < 9; j++) {   // 현재 열 개수 9개라면 9로 맞추기
-      const cell = newRow.insertCell();
-      cell.contentEditable = "true";
-    }
-  }
-
-  // 🔥 데이터 붙여넣기
-  rows.forEach((rowText, i) => {
-
-    const cols = rowText.split("\t");
-    const row = tbody.rows[startRow + i];
-
-    cols.forEach((colText, j) => {
-      const cell = row.cells[startCol + j];
-      if (cell) {
-        cell.innerText = colText.trim();
-      }
-    });
-
-  });
-
-    // 🔥 합계 자동 갱신 (있다면)
-  if (typeof updateSummary === "function") {
-    updateSummary();
-  }
-
-  // 🔥 붙여넣기도 반드시 저장 (paste는 input 이벤트를 발생시키지 않음)
-  saveOrderData();
-
+// 셀 입력은 주문페이지공통적용.js가 처리 (줄바꿈 메모 지원), 여기서는 후처리만
+document.getElementById("orderTable").addEventListener("paste", function() {
+  setTimeout(function(){
+    if (typeof updateSummary === "function") updateSummary();
+    saveOrderData();
+  }, 100);
 });
-
 
 </script>
 
