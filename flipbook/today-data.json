@@ -1,82 +1,96 @@
 {
- "updated": "2026-12-30 08:50",
+ "updated": "2026-12-30 09:50",
  "weather": [
   [
    "서울·경기",
    "맑음",
-   -4
+   -3
   ],
   [
    "인천",
    "맑음",
-   -6
+   -4
   ],
   [
    "강원 영서",
-   "맑음",
-   -7
+   "구름많음",
+   -6
   ],
   [
    "강원 영동",
    "맑음",
-   0
+   2
   ],
   [
    "충북",
    "맑음",
-   -5
+   -3
   ],
   [
    "충남·대전",
    "맑음",
-   -5
+   -3
   ],
   [
    "전북",
    "맑음",
-   -4
+   0
   ],
   [
    "전남·광주",
    "맑음",
-   -5
+   -2
   ],
   [
    "경북·대구",
    "맑음",
-   -4
+   -2
   ],
   [
    "경남·부산",
    "맑음",
-   -2
+   -1
   ],
   [
    "울산",
    "맑음",
-   -1
+   1
   ],
   [
    "제주",
    "맑음",
-   3
+   5
   ]
  ],
- "wx_time": "12/30 8시 관측",
+ "wx_time": "12/30 9시 관측",
  "news": [
   [
    "떡·쌀",
-   "롯데마트, 새해 첫 ‘통큰데이’… 반값 한우부터 떡국 재료까지 총출동",
-   "viva100.com",
+   "담양 쌀로 비빔밥, 제주 무로 깍두기… 세계로 퍼진 ‘한국의 맛’[K푸...",
+   "munhwa.com",
    "2026-12-30",
-   "https://www.viva100.com/article/20261230500076"
+   "https://www.munhwa.com/article/11642213?ref=naver"
   ],
   [
    "떡·쌀",
-   "[식량과 식탁사이] 국산 쌀 소비 촉진을 위한 근본 대책은 무엇인가?",
-   "farminsight.net",
+   "[유통갤러리] 파리바게뜨, 2027년 새해 맞아 ‘복떡이 케이크’ 출시 外",
+   "theviewers.co.kr",
    "2026-12-30",
-   "https://www.farminsight.net/news/articleView.html?idxno=16974"
+   "https://theviewers.co.kr/View.aspx?No=4379529"
+  ],
+  [
+   "떡·쌀",
+   "식품업계, 2027년 새해 맞아 '복(福)떡이 케이크' 출시·'제3회 동원 AI ...",
+   "wsobi.com",
+   "2026-12-30",
+   "https://www.wsobi.com/news/articleView.html?idxno=400983"
+  ],
+  [
+   "떡·쌀",
+   "한우·킹크랩 반값에 떡국 재료까지…롯데마트, 새해 첫 '통큰데이'",
+   "전자신문",
+   "2026-12-30",
+   "https://www.etnews.com/20261230000071"
   ],
   [
    "제지·포장",
@@ -84,20 +98,6 @@
    "bizwnews.com",
    "2026-12-30",
    "http://www.bizwnews.com/news/articleView.html?idxno=156773"
-  ],
-  [
-   "떡·쌀",
-   "2026년 수확기 쌀값 20kg 5만7614원…전년 수준 유지",
-   "segye.com",
-   "2026-12-29",
-   "https://www.segye.com/newsView/20261229516958?OutUrl=naver"
-  ],
-  [
-   "떡·쌀",
-   "농민 반발 파주쌀 수매제 해결 가닥",
-   "KBS",
-   "2026-12-29",
-   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751206&ref=A"
   ],
   [
    "제지·포장",
@@ -119,17 +119,15 @@
    "newsworker.co.kr",
    "2026-12-29",
    "https://www.newsworker.co.kr/news/articleView.html?idxno=522266"
-  ],
-  [
-   "K-떡",
-   "한국의 맛에 반한 베트남 유학생, 떡제조전문가 되다",
-   "domin.co.kr",
-   "2026-12-27",
-   "https://www.domin.co.kr/news/articleView.html?idxno=1579962"
   ]
  ],
- "news_time": "12/30 08시",
+ "news_time": "12/30 09시",
  "sise": [
+  [
+   "쌀 (20kg)",
+   "63,800원",
+   "▲0.5%"
+  ],
   [
    "찹쌀 (1kg)",
    "4,604원",
