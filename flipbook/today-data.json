@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-31 12:50",
+ "updated": "2026-12-31 13:50",
  "weather": [
   [
    "서울·경기",
-   "흐림",
-   2
+   "눈",
+   1
   ],
   [
    "인천",
    "흐림",
-   2
+   1
   ],
   [
    "강원 영서",
@@ -19,17 +19,17 @@
   [
    "강원 영동",
    "흐림",
-   7
+   8
   ],
   [
    "충북",
    "흐림",
-   2
+   3
   ],
   [
    "충남·대전",
    "흐림",
-   3
+   4
   ],
   [
    "전북",
@@ -39,7 +39,7 @@
   [
    "전남·광주",
    "흐림",
-   4
+   5
   ],
   [
    "경북·대구",
@@ -49,21 +49,42 @@
   [
    "경남·부산",
    "흐림",
-   6
+   7
   ],
   [
    "울산",
    "흐림",
-   6
+   7
   ],
   [
    "제주",
    "흐림",
-   11
+   12
   ]
  ],
- "wx_time": "12/31 12시 관측",
+ "wx_time": "12/31 13시 관측",
  "news": [
+  [
+   "제지·포장",
+   "롯데웰푸드, 제품가격 평균 8.9% 인상…\"원재료·포장비 급등\"",
+   "newslock.co.kr",
+   "2026-12-31",
+   "http://www.newslock.co.kr/news/articleView.html?idxno=143818"
+  ],
+  [
+   "제지·포장",
+   "원재료·포장재·가공비 ‘삼중고’ …롯데웰푸드, 제과·푸드 가격 인상",
+   "wemakenews.co.kr",
+   "2026-12-31",
+   "https://wemakenews.co.kr/news/view.php?no=27225"
+  ],
+  [
+   "떡·쌀",
+   "수확기 쌀값 20㎏당 5만7614원",
+   "naeil.com",
+   "2026-12-31",
+   "https://www.naeil.com/news/read/614224?ref=naver"
+  ],
   [
    "떡·쌀",
    "홈플러스 익스프레스, 새해 장보기 수요 공략...제철 과일부터 떡국 재...",
@@ -86,13 +107,6 @@
    "https://www.swtvnews.com/news/newsview.php?ncode=1065571609917160"
   ],
   [
-   "떡·쌀",
-   "떡집서 뜬 호박인절미, 양산빵으로…식품업계 '쫀득' 경쟁",
-   "newsfreezone.co.kr",
-   "2026-12-31",
-   "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726722"
-  ],
-  [
    "제지·포장",
    "中 티슈 ‘밀어내기’ 공습에 떠는 日 제지 업계… 2010년대 악몽 재연...",
    "g-enews.com",
@@ -107,20 +121,6 @@
    "https://biz.chosun.com/international/international_general/2026/12/30/VRSEIEUX5VGWDIG2YREAUQCHCA/?utm_source=naver&utm_medium=original&utm_campaign=biz"
   ],
   [
-   "제지·포장",
-   "수출 컨테이너 늘자 '포장 대란' 조짐…율촌화학까지 들썩이는 호재 있...",
-   "pinpointnews.co.kr",
-   "2026-12-30",
-   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519124"
-  ],
-  [
-   "제지·포장",
-   "금융투자협회, 넷마블에프앤씨·대양제지공업 K-OTC 지정...30일부터 거래",
-   "bizwnews.com",
-   "2026-12-30",
-   "http://www.bizwnews.com/news/articleView.html?idxno=156773"
-  ],
-  [
    "K-떡",
    "“1.8조 담합부터 ‘떡지순례’까지”…격변의 식품업계 [2026 유통업계...",
    "매일경제",
@@ -128,17 +128,22 @@
    "https://www.mk.co.kr/article/12244225"
   ]
  ],
- "news_time": "12/31 12시",
+ "news_time": "12/31 13시",
  "sise": [
   [
    "쌀 (20kg)",
-   "64,029원",
-   "▲1.2%"
+   "63,502원",
+   "-"
+  ],
+  [
+   "찹쌀 (1kg)",
+   "4,607원",
+   "▼11.1%"
   ],
   [
    "붉은팥(국산) (500g)",
-   "9,693원",
-   "▼25.5%"
+   "12,163원",
+   "-"
   ]
  ],
  "sise_time": "12.30"
