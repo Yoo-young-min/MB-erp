@@ -1,68 +1,68 @@
 {
- "updated": "2026-12-31 22:50",
+ "updated": "2027-01-01 03:04",
  "weather": [
   [
    "서울·경기",
    "맑음",
-   -6
+   -10
   ],
   [
    "인천",
    "맑음",
-   -5
+   -9
   ],
   [
    "강원 영서",
-   "구름많음",
-   -2
+   "맑음",
+   -8
   ],
   [
    "강원 영동",
    "맑음",
-   3
+   -2
   ],
   [
    "충북",
-   "구름많음",
-   -1
+   "맑음",
+   -6
   ],
   [
    "충남·대전",
-   "구름많음",
-   0
+   "맑음",
+   -5
   ],
   [
    "전북",
-   "구름많음",
-   1
+   "맑음",
+   -3
   ],
   [
    "전남·광주",
-   "눈",
-   1
+   "흐림",
+   -1
   ],
   [
    "경북·대구",
-   "흐림",
-   3
+   "맑음",
+   -1
   ],
   [
    "경남·부산",
-   "흐림",
-   6
+   "구름많음",
+   3
   ],
   [
    "울산",
-   "흐림",
-   5
+   "구름많음",
+   2
   ],
   [
    "제주",
-   "비",
-   8
+   "흐림",
+   5
   ]
  ],
- "wx_time": "12/31 22시 관측",
+ "wx_time": "1/1 2시 관측",
  "news": [
   [
    "떡·쌀",
@@ -86,20 +86,6 @@
    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753185&ref=A"
   ],
   [
-   "제지·포장",
-   "롯데웰푸드, 원재료·포장재 가격 상승에 일부 제품값 인상",
-   "newscj.com",
-   "2026-12-31",
-   "https://www.newscj.com/news/articleView.html?idxno=3462413"
-  ],
-  [
-   "떡·쌀",
-   "홈플러스 익스프레스, 새해 장보기 수요 공략...제철 과일부터 떡국 재...",
-   "e-science.co.kr",
-   "2026-12-31",
-   "https://www.e-science.co.kr/news/articleView.html?idxno=143569"
-  ],
-  [
    "떡·쌀",
    "떡집서 뜬 호박인절미, 양산빵으로…식품업계 '쫀득' 경쟁",
    "newsfreezone.co.kr",
@@ -119,9 +105,23 @@
    "kjdaily.com",
    "2026-12-30",
    "https://www.kjdaily.com/article.php?aid=1798630419696751227"
+  ],
+  [
+   "떡·쌀",
+   "'생생정보' 떠나요 이야기로, 울산에서 만나는 특별한 떡국 이야기",
+   "joongangenews.com",
+   "2026-12-30",
+   "https://www.joongangenews.com/news/articleView.html?idxno=574377"
+  ],
+  [
+   "제지·포장",
+   "중국산 티슈에 잠식되는 日 제지업계… “철강 악몽 반복될라”",
+   "조선일보",
+   "2026-12-30",
+   "https://biz.chosun.com/international/international_general/2026/12/30/VRSEIEUX5VGWDIG2YREAUQCHCA/?utm_source=naver&utm_medium=original&utm_campaign=biz"
   ]
  ],
- "news_time": "12/31 22시",
+ "news_time": "1/1 03시",
  "sise": [
   [
    "찹쌀 (1kg)",
