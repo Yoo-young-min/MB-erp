@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 11:50",
+ "updated": "2027-01-02 12:50",
  "weather": [
   [
    "서울·경기",
@@ -65,6 +65,13 @@
  "wx_time": "1/2 11시 관측",
  "news": [
   [
+   "떡·쌀",
+   "하얀 김 속 뽑아낸 새해 가래떡…정미년 맞는 전남광주 방앗간",
+   "jnilbo.com",
+   "2027-01-02",
+   "https://www.jnilbo.com/news/articleView.html?idxno=90000100344"
+  ],
+  [
    "제지·포장",
    "\"종이팩, 폐지와 섞지 마세요\"…공동주택 종이팩 분리배출 의무화",
    "nocutnews.co.kr",
@@ -100,13 +107,6 @@
    "https://www.g-enews.com/view.php?ud=2026123020143141510c8c1c064d_1"
   ],
   [
-   "떡·쌀",
-   "‘생생정보’ 수육·안동국시 맛집…울산 이색 떡국",
-   "kjdaily.com",
-   "2026-12-30",
-   "https://www.kjdaily.com/article.php?aid=1798630419696751227"
-  ],
-  [
    "제지·포장",
    "중국산 티슈에 잠식되는 日 제지업계… “철강 악몽 반복될라”",
    "조선일보",
@@ -121,7 +121,7 @@
    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519124"
   ]
  ],
- "news_time": "1/2 11시",
+ "news_time": "1/2 12시",
  "sise": [
   [
    "찹쌀 (1kg)",
