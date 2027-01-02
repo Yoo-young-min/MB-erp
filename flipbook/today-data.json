@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 19:50",
+ "updated": "2027-01-02 20:50",
  "weather": [
   [
    "서울·경기",
@@ -65,6 +65,13 @@
  "wx_time": "1/2 19시 관측",
  "news": [
   [
+   "제지·포장",
+   "영천시, 2027년 1월부터 공동주택 종이팩 별도 배출",
+   "gukjenews.com",
+   "2027-01-02",
+   "https://www.gukjenews.com/news/articleView.html?idxno=3799053"
+  ],
+  [
    "K-떡",
    "이 대통령 '떡국 영상' 빈축…'20대 85.4% 국정수행 잘못' 뉴스 자막 삭...",
    "wikitree.co.kr",
@@ -126,16 +133,9 @@
    "조선일보",
    "2026-12-30",
    "https://biz.chosun.com/international/international_general/2026/12/30/VRSEIEUX5VGWDIG2YREAUQCHCA/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-  ],
-  [
-   "제지·포장",
-   "수출 컨테이너 늘자 '포장 대란' 조짐…율촌화학까지 들썩이는 호재 있...",
-   "pinpointnews.co.kr",
-   "2026-12-30",
-   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519124"
   ]
  ],
- "news_time": "1/2 19시",
+ "news_time": "1/2 20시",
  "sise": [
   [
    "쌀 (20kg)",
